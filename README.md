@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logotype_gurudogeo.jpg" alt="Gurudo Geo Logo" width="300" />
+  <img src="logotype_gurudogeo.png" alt="Gurudo Geo Logo" width="300" />
 </p>
 
 Gurudo Geo is a modern work time management and workforce monitoring application focused on location-aware work tracking. It helps employers and employees manage work sessions, track time, and increase productivity while ensuring that work is actually performed at the designated workplace.

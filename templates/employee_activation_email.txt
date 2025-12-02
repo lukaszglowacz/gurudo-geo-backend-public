@@ -1,0 +1,10 @@
+Hej {{ first_name }},
+
+Välkommen till Gurudo! För att aktivera ditt konto anger du följande kod i appen:
+
+Aktiveringskod: {{ activation_code }}
+
+Om du inte känner igen det här meddelandet kan du ignorera det.
+
+Med vänliga hälsningar,  
+Gurudo

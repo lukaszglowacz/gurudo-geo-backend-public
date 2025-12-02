@@ -1,0 +1,76 @@
+# ======================
+# Python
+# ======================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.egg
+*.manifest
+
+# Virtual environments
+venv/
+.env/
+.env.bak/
+.venv/
+
+# ======================
+# Django
+# ======================
+*.log
+*.pot
+*.pyc
+*.sqlite3
+db.sqlite3
+media/
+staticfiles/
+static/
+
+# Local settings
+local_settings.py
+
+# ======================
+# Environments
+# ======================
+.env
+.env.local
+.env.production
+.env.development
+.env.staging
+
+# ======================
+# IDE / Editors
+# ======================
+.idea/
+.vscode/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# ======================
+# MacOS / Linux / Windows OS files
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# PyInstaller
+# ======================
+*.spec
+
+# ======================
+# Tests / Coverage
+# ======================
+htmlcov/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+test-results/
+reports/

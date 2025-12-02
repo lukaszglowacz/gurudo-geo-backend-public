@@ -16,6 +16,7 @@ In its current version, Gurudo Geo offers:
 ---
 
 1. [Introduction](#introduction)
+   1. [🌐 Live Demo](#-live-demo)
 2. [Key Features](#key-features)
    1. [Geolocation-Based Work Session Control](#geolocation-based-work-session-control)
    2. [Automated Work Time Tracking](#automated-work-time-tracking)
@@ -121,6 +122,11 @@ The core goals of Gurudo Geo include:
 - Enabling communication workflows and event-driven email automation through Klaviyo.
 
 This documentation explains the system’s architecture, installation steps, feature logic, integrations, and provides example code components demonstrating how key workflow elements are implemented.
+
+### 🌐 Live Demo
+
+- **Landing Page:** https://www.gurudo.se  
+- **Web Application:** https://app.gurudo.se 
 
 
 ---
